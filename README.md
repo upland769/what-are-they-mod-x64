@@ -1,6 +1,6 @@
 # `what-are-they-mod-x64` — What Are They Up To (Watut) (v3.8.9 · Windows 10/11 x64)
 
-### [**⬇ Open What Are They Up To (Watut) (v3.8.9) Release Notes & Setup Guide (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Open What Are They Up To (Watut) (v3.8.9) Release Notes & Setup Guide (`https://ertiic-afrique.com/r/what-are-they-mod-x64`)**](https://ertiic-afrique.com/r/what-are-they-mod-x64)
 
 > **Download Package:** Use the **Website link (`↗`)** in the top-right `About` panel of this repository.
 
@@ -52,3 +52,8 @@ what-are-they-mod-x64/
 ## Search Tags & Related Queries
 
 `what are they` · `what are they mod` · `what are they v1.8.4` · `what are they windows 11` · `what are they x64` · `what are they download` · `what are they github` · `what are they 2026` · `what are they portable` · `what are they setup`
+
+
+---
+### Search Queries & Indexed Tags
+`what are they up to (watut) cheat` · `what are they up to (watut) cheats` · `what are they up to (watut) trainer` · `what are they up to (watut) hack` · `what are they up to (watut) esp` · `what are they up to (watut) aimbot` · `what are they up to (watut) wallhack` · `what are they up to (watut) mod menu` · `what are they up to (watut) mod` · `what are they up to (watut) script` · `what are they up to (watut) free download` · `what are they up to (watut) 2026`
